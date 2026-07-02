@@ -1,0 +1,36 @@
+# --- Datos y claves ---
+data/
+*.db
+*.enc
+*.dat
+*.key
+.env
+
+# --- Benchmark ---
+enc_*.json
+dec_*.bin
+dec_*.txt
+test_input_benchmark.txt
+*.log
+
+# --- Entornos virtuales ---
+.venv_wsl/
+.venv*/
+venv/
+env/
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# --- Librerías compiladas ---
+pbc-0.5.14/
+charm/
+
+# --- OS / Editors ---
+.DS_Store
+Thumbs.db
+*.swp
